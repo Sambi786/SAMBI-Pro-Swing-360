@@ -1,0 +1,6 @@
+{
+  "name": "SAMBI Pro-Swing 360",
+  "description": "An executive-grade professional golf simulator with precision physics and real-time telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
